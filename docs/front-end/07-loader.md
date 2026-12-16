@@ -94,10 +94,11 @@ O vidro é desenhado pela placa de vídeo. Durante a entrada (1,6 s), cada quadr
 - Outras letras exigem novos polígonos em `sliceLetters.ts`, com no máximo 4 discos por fatia.
 
 ## 9. Pendências e próximos passos
-- Parte 08: fundo do rodapé, selos e ponteiro com as bibliotecas.
+- Parte 08: selos e ponteiro com as bibliotecas.
 - Parte 09: conferir o loader com o servidor do Render adormecido.
 
 ## 10. Histórico
 | Data | Mudança |
 |---|---|
 | 2026-12-16 | Criação |
+| 2026-12-16 | Parte 08: fundo do rodapé aplicado; pendência atualizada |

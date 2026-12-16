@@ -16,6 +16,13 @@ vi.stubGlobal(
     },
 );
 
+vi.stubGlobal("matchMedia", (media: string) => ({
+    matches: false,
+    media,
+    addEventListener: () => {},
+    removeEventListener: () => {},
+}));
+
 HTMLDialogElement.prototype.showModal = function showModal(): void {
     this.open = true;
 };

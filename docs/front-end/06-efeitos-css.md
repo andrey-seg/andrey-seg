@@ -59,7 +59,7 @@ sequenceDiagram
 | `TechBadge` | `technologyId`, `size` (`small` ou `large`) |
 | `TechnologyDialog` | `technology`, `onClose()` |
 | `BadgeStage` | `technologyId` |
-| `useIsVisible<T>()` | `{ ref, isVisible }` |
+| `useIsVisible<T>(margin?)` | `{ ref, isVisible }` |
 | `getBadgeRotation(horizontalRatio, verticalRatio)` | `{ x, y }` em graus; as entradas vão de 0 a 1 |
 
 ## 6. Decisões tomadas
@@ -107,3 +107,4 @@ sequenceDiagram
 |---|---|
 | 2026-12-16 | Criação |
 | 2026-12-16 | Parte 07: corrigido o `npm run test`, que terminava com erro porque o ambiente de testes não tem `scrollIntoView`. O site não era afetado |
+| 2026-12-16 | Parte 08: `useIsVisible` ganhou a margem opcional |

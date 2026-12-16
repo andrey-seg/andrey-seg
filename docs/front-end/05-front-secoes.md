@@ -100,7 +100,6 @@ As classes sem prefixo valem para o celular. As que começam com `lg:` valem a p
 
 ## 9. Pendências e próximos passos
 - O dono precisa fornecer o PDF do currículo e, se quiser cartões que abrem, os textos das soft skills.
-- Parte 08: fundo do rodapé.
 
 ## 10. Histórico
 | Data | Mudança |
@@ -108,3 +107,4 @@ As classes sem prefixo valem para o celular. As que começam com `lg:` valem a p
 | 2026-12-16 | Criação |
 | 2026-12-16 | Parte 06: efeitos e logos adicionados, descritos no relatório 06 |
 | 2026-12-16 | Parte 07: a montagem das seções passou da `HomePage` para o `ProfileContent` |
+| 2026-12-16 | Parte 08: fundo do rodapé aplicado; pendência removida |
