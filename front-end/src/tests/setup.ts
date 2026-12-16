@@ -24,3 +24,7 @@ HTMLDialogElement.prototype.close = function close(): void {
     this.open = false;
     this.dispatchEvent(new Event("close"));
 };
+
+HTMLCanvasElement.prototype.getContext = () => null;
+
+Element.prototype.scrollIntoView = () => {};

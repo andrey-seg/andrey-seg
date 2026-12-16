@@ -10,7 +10,7 @@ Caminhos a partir de `front-end/src/`.
 
 | Arquivo | Responsabilidade |
 |---|---|
-| `pages/HomePage.tsx` | escolhe o estado da tela e monta as seções na ordem |
+| `components/ProfileContent.tsx` | escolhe o estado da tela e monta as seções na ordem (até a parte 06, ficava na `HomePage`) |
 | `components/Section.tsx`, `SectionTitle.tsx` | espaçamento, linha de cima e título das seções |
 | `components/LinkButton.tsx` | link com aparência de botão (`primary` ou `secondary`) |
 | `components/HeroSection.tsx` | abertura: nome, título, botões e a palavra DEV |
@@ -25,11 +25,11 @@ Caminhos a partir de `front-end/src/`.
 | `index.css` | entrelinha padrão de 1,65 e peso 300 |
 
 ## 3. Como funciona
-Só a `HomePage` conhece o perfil inteiro. Ela entrega a cada seção apenas os dados que a seção usa.
+Só o `ProfileContent` conhece o perfil inteiro. Ela entrega a cada seção apenas os dados que a seção usa.
 
 ```mermaid
 flowchart TD
-    H[HomePage] --> A[HeroSection]
+    H[ProfileContent] --> A[HeroSection]
     H --> B[AboutSection]
     H --> C[ExperienceSection] --> C1[ExperienceItem]
     H --> D[ProfileSidebar] --> D1[SidebarGroup]
@@ -93,8 +93,8 @@ As classes sem prefixo valem para o celular. As que começam com `lg:` valem a p
 
 ## 8. Como dar manutenção
 - Para mudar um texto do currículo, altere `back-end/src/seed.ts`, não os componentes. Só os títulos das seções e os textos dos botões ficam no front.
-- Para ativar o "Baixar PDF", salve o arquivo em `front-end/public/curriculo-andrey-segobia.pdf` e troque o `null` de `RESUME_URL`, em `HomePage.tsx`, pelo endereço que está no comentário.
-- Para mudar a ordem das seções, mova os componentes em `HomePage.tsx`.
+- Para ativar o "Baixar PDF", salve o arquivo em `front-end/public/curriculo-andrey-segobia.pdf` e troque o `null` de `RESUME_URL`, em `ProfileContent.tsx`, pelo endereço que está no comentário.
+- Para mudar a ordem das seções, mova os componentes em `ProfileContent.tsx`.
 - Duas frases iguais no mesmo cargo ou projeto causam aviso de `key` repetida.
 - Os ids `contato` e `projetos` são usados pelos botões da abertura.
 
@@ -107,3 +107,4 @@ As classes sem prefixo valem para o celular. As que começam com `lg:` valem a p
 |---|---|
 | 2026-12-16 | Criação |
 | 2026-12-16 | Parte 06: efeitos e logos adicionados, descritos no relatório 06 |
+| 2026-12-16 | Parte 07: a montagem das seções passou da `HomePage` para o `ProfileContent` |

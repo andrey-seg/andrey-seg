@@ -20,7 +20,7 @@ Caminhos a partir de `front-end/`.
 | `src/hooks/useProfile.ts` | guarda o perfil, o carregamento e o erro |
 | `src/utils/formatMonth.ts` | `2026-06` → `06/2026` |
 | `src/utils/formatPeriod.ts` | junta início e fim; sem fim, mostra "atual" |
-| `src/pages/HomePage.tsx` | mostra um dos quatro estados da tela |
+| `src/pages/HomePage.tsx` | busca o perfil e mostra a tela (os estados estão em `ProfileContent`, desde a parte 07) |
 | `src/tests/CreateProfile.ts` | perfil de exemplo usado pelos testes |
 
 ## 3. Como funciona
@@ -96,7 +96,6 @@ Fontes: `font-display` (Apfel Grotezk), `font-mono` (Space Mono) e `font-sans` (
 - Use `http://localhost:5173`, e não `127.0.0.1`: a API só libera o primeiro endereço.
 
 ## 9. Pendências e próximos passos
-- Parte 07: o loader substitui o texto "Carregando currículo…".
 - Parte 09: configurar a base `/andrey-seg/` e o `VITE_API_URL` de produção.
 
 ## 10. Histórico

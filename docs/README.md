@@ -11,7 +11,7 @@ O padrão de código está em [CODING-STANDARDS.md](../CODING-STANDARDS.md).
 | 04 | Front: base | ✅ concluída | [04-front-base](front-end/04-front-base.md) |
 | 05 | Front: seções | ✅ concluída | [05-front-secoes](front-end/05-front-secoes.md) |
 | 06 | Efeitos CSS | ✅ concluída | [06-efeitos-css](front-end/06-efeitos-css.md) |
-| 07 | Loader | ⬜ a fazer | |
+| 07 | Loader | ✅ concluída | [07-loader](front-end/07-loader.md) |
 | 08 | Bibliotecas de efeito | ⬜ a fazer | |
 | 09 | Deploy | ⬜ a fazer | |
 

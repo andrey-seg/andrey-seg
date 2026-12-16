@@ -74,7 +74,7 @@ sequenceDiagram
 
 ## 7. Verificação
 - `npm run typecheck`: sem erros.
-- `npm run test`: 33 testes passando, em 12 arquivos.
+- `npm run test`: 33 testes passando, em 12 arquivos, mas com 2 erros não capturados, percebidos e corrigidos só na parte 07 (ver Histórico).
 - `npm run build`: concluído.
 - No Brave, com mouse e teclado simulados:
   - nome digitando, cargos e projetos entrando em ordem, e a linha crescendo;
@@ -100,10 +100,10 @@ sequenceDiagram
 - `overflow-hidden` em volta de um elemento com `reveal-on-scroll` quebra o efeito.
 
 ## 9. Pendências e próximos passos
-- Parte 07: o loader cobre a página no início. Será preciso começar a digitação do nome só depois que ele sair.
 - Parte 08: trocar o selo em CSS pelo Enamel Badge, e conferir a licença da ReactDrops antes de publicar.
 
 ## 10. Histórico
 | Data | Mudança |
 |---|---|
 | 2026-12-16 | Criação |
+| 2026-12-16 | Parte 07: corrigido o `npm run test`, que terminava com erro porque o ambiente de testes não tem `scrollIntoView`. O site não era afetado |
