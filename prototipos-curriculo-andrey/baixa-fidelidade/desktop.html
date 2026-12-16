@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Currículo — desktop</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:#222}a:hover{color:#000}
+h1,h2,h3,p,ul,ol{margin:0;padding:0}ul,ol{list-style:none}
+.s{padding:64px 96px;border-top:1px solid #bbb;display:flex;flex-direction:column;gap:28px}
+h2{font-size:28px;letter-spacing:-.01em}h3{font-size:18px}
+.l{height:9px;background:#d4d4d4}
+.btn{border:2px solid #222;min-height:48px;padding:0 22px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;font-size:15px;text-decoration:none}
+.job{position:relative;padding:0 0 32px 28px;border-left:2px solid #777;display:flex;flex-direction:column;gap:10px}
+.job::before{content:"";position:absolute;left:-7px;top:3px;width:12px;height:12px;border-radius:50%;background:#fff;border:2px solid #222}
+.job:last-child{padding-bottom:0;border-color:transparent}
+.side{background:#e6e6e6;box-sizing:border-box;padding:64px 48px;display:flex;flex-direction:column;gap:16px}
+.side li{border-top:1px solid #999;padding:12px 0;font-size:15px;display:flex;justify-content:space-between;gap:12px}
+.chip{border:2px solid #555;padding:14px 26px;font-size:16px;white-space:nowrap;background:#fff}
+.note{font-size:13px;color:#555}
+</style>
+</helmet>
+<div style="background:#fff;color:#222;font-family:system-ui,sans-serif">
+<header style="display:flex;flex-wrap:wrap">
+<div style="flex:999 1 600px;display:flex;flex-direction:column;justify-content:center;gap:24px;padding:64px 96px;box-sizing:border-box">
+<p style="font-size:15px">-- currículo 2XXX</p>
+<h1 style="font-size:112px;line-height:.95;letter-spacing:-.03em">Andrey<br>Segobia</h1>
+<p style="font-size:22px">Desenvolvedor Full-Stack<br>Nova Andradina, MS</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px"><a class="btn" href="#contato" style="background:#222;color:#fff">Entrar em contato</a><a class="btn" href="#projetos">Ver projetos</a></div>
+</div>
+<div role="img" aria-label="Efeito esmaecer com a palavra dev" style="flex:1 1 440px;min-height:500px;background:#e6e6e6;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden"><span aria-hidden="true" style="font-size:210px;font-weight:800;line-height:1;letter-spacing:-.05em;background:linear-gradient(#777,#e6e6e6 92%);-webkit-background-clip:text;background-clip:text;color:transparent">dev</span><span class="note">efeito esmaecer (como o original)</span></div>
+</header>
+<section class="s"><h2>Sobre mim</h2><div style="max-width:640px;display:flex;flex-direction:column;gap:14px"><div class="l"></div><div class="l"></div><div class="l" style="width:70%"></div></div></section>
+<div style="display:flex;flex-wrap:wrap;border-top:1px solid #bbb">
+<div style="flex:999 1 700px;min-width:0">
+<section class="s" style="border:0"><h2>Experiência</h2><ol><li class="job"><h3>Freelancer</h3><p style="font-size:14px">Freelancer · atual</p><div class="l"></div><div class="l" style="width:70%"></div></li><li class="job"><h3>Assistente Administrativo</h3><p style="font-size:14px">JBS Carnes · [período]</p><div class="l"></div><div class="l" style="width:70%"></div></li><li class="job"><h3>Atendente</h3><p style="font-size:14px">Logos (terceirizada Energisa) · [período]</p><div class="l"></div><div class="l" style="width:70%"></div></li></ol></section>
+<section class="s" id="projetos"><h2>Projetos</h2><ul style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px"><li style="border:2px solid #555;padding:20px;display:flex;flex-direction:column;gap:12px;min-height:168px;box-sizing:border-box"><h3>Projeto 001</h3><p style="font-size:14px">nome do projeto</p><div class="l"></div><div class="l" style="width:65%"></div></li><li style="border:2px solid #555;padding:20px;display:flex;flex-direction:column;gap:12px;min-height:168px;box-sizing:border-box"><h3>Projeto 002</h3><p style="font-size:14px">nome do projeto</p><div class="l"></div><div class="l" style="width:65%"></div></li><li style="border:2px solid #555;padding:20px;display:flex;flex-direction:column;gap:12px;min-height:168px;box-sizing:border-box"><h3>Projeto 003</h3><p style="font-size:14px">nome do projeto</p><div class="l"></div><div class="l" style="width:65%"></div></li><li style="border:2px solid #555;padding:20px;display:flex;flex-direction:column;gap:12px;min-height:168px;box-sizing:border-box"><h3>Projeto 004</h3><p style="font-size:14px">nome do projeto</p><div class="l"></div><div class="l" style="width:65%"></div></li></ul></section>
+</div>
+<aside class="side" style="flex:1 1 420px">
+<h2>Formação</h2>
+<ul><li>Análise e Desenvolvimento de Sistemas</li><li>Técnico agropecuária</li></ul>
+<h2 style="margin-top:24px">Idiomas</h2>
+<ul><li><span>Português</span><span>nativo</span></li><li><span>Inglês</span><span>intermediário</span></li><li><span>Espanhol</span><span>básico</span></li><li><span>Italiano</span><span>básico</span></li></ul>
+</aside>
+</div>
+<section class="s"><h2>Tecnologias</h2>
+<div style="overflow:hidden;margin:0 -96px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)"><div style="display:flex;gap:16px;width:max-content;margin-left:-40px"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">Java</span><span class="chip">Python</span><span class="chip">[tecnologia]</span><span class="chip">[tecnologia]</span><span class="chip">[tecnologia]</span></div></div>
+<p class="note">Faixa que passa na horizontal; pausa ao passar o mouse ou tocar.</p></section>
+<section class="s"><h2>Soft skills</h2><ul style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:24px"><li style="border-top:3px solid #222;padding:14px 0 4px;font-size:16px">Trabalho em equipe</li><li style="border-top:3px solid #222;padding:14px 0 4px;font-size:16px">Comunicação clara</li><li style="border-top:3px solid #222;padding:14px 0 4px;font-size:16px">Organização</li><li style="border-top:3px solid #222;padding:14px 0 4px;font-size:16px">Proatividade</li><li style="border-top:3px solid #222;padding:14px 0 4px;font-size:16px">Aprendizado contínuo</li></ul><p style="font-size:15px"><strong>Próximos objetivos:</strong> React, NoSQL e DevOps</p></section>
+<footer class="s" id="contato" style="background:#222;color:#fff;border:0"><h2>Vamos conversar?</h2><div style="display:flex;flex-direction:row;gap:12px"><span class="btn" style="border-color:#fff">E-mail</span><span class="btn" style="border-color:#fff">LinkedIn</span><span class="btn" style="border-color:#fff">GitHub</span><span class="btn" style="border-color:#fff">Baixar PDF</span></div></footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":2650}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

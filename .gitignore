@@ -1,0 +1,13 @@
+# Zips duplicate the extracted folders
+*.zip
+
+# Third-party agent skills, reinstallable from skills-lock.json
+.agents/
+
+# Dependencies, builds and secrets
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+.DS_Store

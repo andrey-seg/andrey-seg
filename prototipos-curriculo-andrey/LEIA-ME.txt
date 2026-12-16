@@ -1,0 +1,7 @@
+Protótipos do currículo de Andrey Segobia
+
+baixa-fidelidade/  desktop e celular (.html e .png)
+alta-fidelidade/   desktop, celular, loader, favicon (.html e .png)
+
+Extraia o zip antes de abrir os .html. Mantenha o arquivo support.js na mesma pasta.
+Os .html precisam de internet (bibliotecas e fontes). As imagens .png abrem sem internet.
