@@ -31,6 +31,90 @@
 
     --text-xs--line-height: 1.65;
     --text-sm--line-height: 1.65;
+
+    --animate-type-first-name: type 1s steps(6, end) 0.3s both;
+    --animate-type-last-name: type 1.2s steps(7, end) 1.4s both;
+    --animate-appear: appear 1.6s ease both;
+    --animate-belt: belt 36s linear infinite;
+
+    @keyframes type {
+        from {
+            clip-path: inset(0 100% 0 0);
+        }
+        to {
+            clip-path: inset(0 -10% 0 0);
+        }
+    }
+
+    @keyframes appear {
+        from {
+            opacity: 0;
+            transform: translateY(24px);
+        }
+        to {
+            opacity: 1;
+            transform: none;
+        }
+    }
+
+    @keyframes belt {
+        to {
+            transform: translateX(-50%);
+        }
+    }
+}
+
+@keyframes reveal {
+    from {
+        opacity: 0;
+        transform: translateY(48px);
+    }
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+@keyframes grow {
+    from {
+        transform: scaleY(0);
+    }
+    to {
+        transform: scaleY(1);
+    }
+}
+
+/* Without scroll-driven animations (or with reduced motion) the content simply stays visible. */
+@utility reveal-on-scroll {
+    @supports (animation-timeline: view()) {
+        @media (prefers-reduced-motion: no-preference) {
+            animation: reveal linear backwards;
+            animation-timeline: view();
+            animation-range: entry 0% entry 55%;
+        }
+    }
+}
+
+@utility grow-on-scroll {
+    @supports (animation-timeline: view()) {
+        @media (prefers-reduced-motion: no-preference) {
+            animation: grow linear backwards;
+            animation-timeline: view();
+            animation-range: entry 10% entry 100%;
+        }
+    }
+}
+
+/* Gold edge and shadow that follow the shape of the logo. */
+@utility logo-edge {
+    filter: drop-shadow(1.5px 0 0 #e8c25a) drop-shadow(-1.5px 0 0 #e8c25a) drop-shadow(0 1.5px 0 #e8c25a)
+        drop-shadow(0 -1.5px 0 #e8c25a) drop-shadow(2px 3px 0 #6b4e14) drop-shadow(0 8px 8px rgb(0 0 0 / 0.6));
+}
+
+/* Black logos need a light outline to be visible on the dark background. */
+@utility logo-light-outline {
+    filter: drop-shadow(2px 0 0 #f4f4f0) drop-shadow(-2px 0 0 #f4f4f0) drop-shadow(0 2px 0 #f4f4f0)
+        drop-shadow(0 -2px 0 #f4f4f0);
 }
 
 @layer base {

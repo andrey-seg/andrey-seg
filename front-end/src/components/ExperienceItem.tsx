@@ -10,7 +10,7 @@ export function ExperienceItem({ experience }: ExperienceItemProps) {
     const details = [experience.company, period, experience.location].filter((detail) => detail !== null).join(" · ");
 
     return (
-        <li className="relative flex flex-col gap-2 border-l border-line pb-9 pl-7 before:absolute before:top-1.5 before:-left-[5px] before:size-[9px] before:rounded-full before:bg-accent last:border-transparent last:pb-0">
+        <li className="reveal-on-scroll relative flex flex-col gap-2 pb-9 pl-7 before:absolute before:top-1.5 before:-left-1 before:z-1 before:size-[9px] before:rounded-full before:bg-accent after:grow-on-scroll after:absolute after:inset-y-0 after:left-0 after:w-px after:origin-top after:bg-line last:pb-0 last:after:hidden">
             <h3 className="leading-[1.4] font-medium">{experience.role}</h3>
             <p className="font-mono text-xs text-accent2">{details}</p>
             {experience.highlights.map((highlight) => (

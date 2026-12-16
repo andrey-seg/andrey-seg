@@ -3,7 +3,7 @@
 **Status:** ✅ concluída · **Data:** 2026-12-16 · **Área:** front-end
 
 ## 1. Objetivo
-Montar as sete seções do site com o conteúdo vindo da API, no desktop e no celular. Os efeitos (animações, movimento no hover, loader e selos) ficam para as partes 06 a 08.
+Montar as sete seções do site com o conteúdo vindo da API, no desktop e no celular. Os efeitos ficam nas partes 06 a 08.
 
 ## 2. Arquivos
 Caminhos a partir de `front-end/src/`.
@@ -18,7 +18,7 @@ Caminhos a partir de `front-end/src/`.
 | `components/ExperienceSection.tsx`, `ExperienceItem.tsx` | lista de cargos com a linha do tempo |
 | `components/ProfileSidebar.tsx`, `SidebarGroup.tsx` | Formação, Certificações, Prêmios e Idiomas |
 | `components/ProjectsSection.tsx`, `ProjectList.tsx`, `ProjectCard.tsx`, `ProjectLink.tsx` | projetos pessoais e acadêmicos |
-| `components/TechnologiesSection.tsx` | nomes das tecnologias e lista por categoria |
+| `components/TechnologiesSection.tsx` | faixa de tecnologias (parte 06) e lista por categoria |
 | `components/SoftSkillsSection.tsx`, `SoftSkillCard.tsx` | soft skills e próximos objetivos |
 | `components/ContactFooter.tsx` | rodapé com os contatos |
 | `utils/formatUrl.ts` | mostra o link sem `https://` |
@@ -72,7 +72,6 @@ As classes sem prefixo valem para o celular. As que começam com `lg:` valem a p
 |---|---|---|
 | Projetos em uma coluna no desktop | a A4 pede isso com todas as letras | duas colunas, como está no protótipo |
 | Cinza `#888888` nos textos secundários | é o valor da A3, que proíbe trocar cores | `#999`, usado no protótipo |
-| Tecnologias só com o nome | os selos com logo são da parte 08, e baixar os ícones depende do dono | imagens provisórias |
 | Textos longos com largura máxima | em telas largas, as linhas ficariam compridas demais para ler | ocupar toda a largura |
 | `key` usa o próprio texto em `highlights` | esses itens não têm id, e o padrão proíbe usar o índice | criar ids para cada frase |
 | Parte com mais de 10 arquivos | a tabela A8 define a parte assim, e os componentes são curtos | dividir em duas |
@@ -101,11 +100,10 @@ As classes sem prefixo valem para o celular. As que começam com `lg:` valem a p
 
 ## 9. Pendências e próximos passos
 - O dono precisa fornecer o PDF do currículo e, se quiser cartões que abrem, os textos das soft skills.
-- Parte 06: nome digitando, entrada das seções na rolagem, hover dos cartões e janela das tecnologias.
-- Parte 08: selos com logo e fundo do rodapé. É preciso autorização do dono para baixar os ícones do Devicon.
-- Os desenhos corretos de REST APIs, POO e Lógica estão em `prototipos-curriculo-andrey/alta-fidelidade/desktop.html`. Os do Anexo C saíram errados.
+- Parte 08: fundo do rodapé.
 
 ## 10. Histórico
 | Data | Mudança |
 |---|---|
 | 2026-12-16 | Criação |
+| 2026-12-16 | Parte 06: efeitos e logos adicionados, descritos no relatório 06 |

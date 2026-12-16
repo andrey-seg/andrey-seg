@@ -4,7 +4,8 @@ interface SoftSkillCardProps {
     softSkill: ISoftSkillDto;
 }
 
-const CARD_CLASSES = "h-full rounded-xs border border-line border-t-accent bg-surface";
+const CARD_CLASSES =
+    "h-full rounded-xs border border-line border-t-accent bg-surface transition-[border-color,transform,box-shadow] duration-350 hover:border-accent hover:shadow-[0_18px_32px_rgb(0_0_0/.55),inset_0_1px_0_rgb(255_255_255/.12)] motion-safe:hover:[transform:perspective(800px)_rotateX(4deg)_rotateY(-6deg)_scale(1.04)]";
 const CONTENT_CLASSES = "flex min-h-[170px] flex-col gap-2.5 px-5 py-6 lg:px-6 lg:py-7";
 
 export function SoftSkillCard({ softSkill }: SoftSkillCardProps) {

@@ -9,7 +9,7 @@ export function ProjectList({ projects }: ProjectListProps) {
     return (
         <ul className="flex flex-col gap-4">
             {projects.map((project) => (
-                <li key={project.id}>
+                <li key={project.id} className="reveal-on-scroll">
                     <ProjectCard project={project} />
                 </li>
             ))}

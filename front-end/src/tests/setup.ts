@@ -1,8 +1,26 @@
 import "@testing-library/jest-dom/vitest";
 import { cleanup } from "@testing-library/react";
-import { afterEach } from "vitest";
+import { afterEach, vi } from "vitest";
 
 // Testing Library only cleans up by itself when Vitest globals are enabled.
 afterEach(() => {
     cleanup();
 });
+
+// jsdom does not implement the features below, so the tests use minimal versions of them.
+vi.stubGlobal(
+    "IntersectionObserver",
+    class {
+        observe(): void {}
+        disconnect(): void {}
+    },
+);
+
+HTMLDialogElement.prototype.showModal = function showModal(): void {
+    this.open = true;
+};
+
+HTMLDialogElement.prototype.close = function close(): void {
+    this.open = false;
+    this.dispatchEvent(new Event("close"));
+};
