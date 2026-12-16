@@ -3,7 +3,7 @@
 **Status:** ✅ concluída · **Data:** 2026-12-16 · **Área:** back-end
 
 ## 1. Objetivo
-Definir o formato dos dados do currículo e as regras que eles precisam respeitar. Ao fim desta parte, o service já entrega um perfil válido, mas ainda não há API nem o conteúdo real do currículo (parte 03).
+Definir o formato dos dados do currículo e as regras que eles precisam respeitar. Ao fim desta parte, o service já entrega um perfil válido; a API e o conteúdo real do currículo ficam na [parte 03](../api/03-api.md).
 
 ## 2. Arquivos
 Caminhos a partir de `back-end/src/`.
@@ -109,14 +109,13 @@ Campos que aceitam `null`:
 ## 8. Como dar manutenção
 - Para adicionar um campo, altere o DTO, depois `Profile.ts` (atributo, validação, construtor e `toDTO()`) e `CreateProfileContent.ts`. O typecheck aponta o que faltar, **menos a validação**.
 - A partir da parte 04, repita a mudança do DTO em `front-end/src/types/`.
-- O repositório em memória perde os dados quando o servidor reinicia. O seed da parte 03 vai recolocá-los.
+- O repositório em memória perde os dados quando o servidor reinicia. O seed da parte 03 os recoloca.
 
 ## 9. Pendências e próximos passos
-- Parte 03: `ensureProfile` com o conteúdo de A6, controller, rotas, `container`, `app` e `server`.
 - Parte 04: o front formata as datas (`2026-06` → `06/2026`) e mostra "atual" quando `endMonth` é `null`.
-- `tests/setup.test.ts`, da parte 01, pode sair na parte 03, quando houver testes de rota.
 
 ## 10. Histórico
 | Data | Mudança |
 |---|---|
 | 2026-12-16 | Criação |
+| 2026-12-16 | Pendências da parte 03 removidas, já concluídas |

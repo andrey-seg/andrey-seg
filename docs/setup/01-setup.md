@@ -14,7 +14,6 @@ Criar a base do monorepo: dois projetos independentes (`back-end/` e `front-end/
 | `back-end/tsconfig.json` | regras do TypeScript (seção 3 do padrão) |
 | `back-end/jest.config.js` | Jest com `ts-jest`, procurando testes em `src/` |
 | `back-end/.env.example` | nomes das variáveis de ambiente do back-end |
-| `back-end/src/tests/setup.test.ts` | prova que Jest, TypeScript, Express e Supertest funcionam juntos |
 | `front-end/package.json` | dependências e scripts do front-end |
 | `front-end/tsconfig.json` | só aponta para os dois arquivos abaixo |
 | `front-end/tsconfig.app.json` | regras do TypeScript para o código do site (`src/`) |
@@ -52,7 +51,7 @@ Variáveis de ambiente (os nomes estão no `.env.example` de cada projeto):
 | back-end | `REPOSITORY_DRIVER` | só aceita `memory` neste projeto |
 | front-end | `VITE_API_URL` | endereço da API |
 
-Nenhuma delas é lida pelo código ainda: as do back entram na parte 03 e a do front na parte 04.
+As do back são lidas desde a parte 03 (valores padrão em [03-api](../api/03-api.md)). A do front será lida na parte 04.
 
 Componente `HomePage`: sem props.
 
@@ -73,7 +72,7 @@ Componente `HomePage`: sem props.
 - `npm run build`: concluído nos dois projetos.
 - `npm run dev` no front: a página respondeu com status 200 e o CSS do Tailwind foi gerado.
 - `npm audit --omit=dev`: 0 vulnerabilidades nos dois. Incluindo as de desenvolvimento, o back tem 18 avisos moderados, ligados ao Jest.
-- **Não testado:** aparência em navegador real, e `npm run dev`/`npm start` do back, que dependem do `server.ts` (parte 03).
+- **Não testado:** aparência em navegador real. O `npm run dev` do back foi verificado na parte 03.
 
 ## 8. Como dar manutenção
 - Para adicionar um plugin do Vite, altere `front-end/vite.config.ts`.
@@ -82,8 +81,6 @@ Componente `HomePage`: sem props.
 - Não rode `npm audit fix --force` no back: ele troca a versão do Jest. Os avisos não afetam produção.
 
 ## 9. Pendências e próximos passos
-- Parte 02: DTOs, model `Profile`, repositório em memória e service.
-- Parte 03: `server.ts`, e como carregar o `.env` (não há `dotenv` na lista de dependências).
 - Parte 04: cores, fontes, favicon, `types/` e `services/`.
 - Parte 05: faltam o PDF do currículo e os textos expandidos das soft skills, que o dono precisa fornecer.
 - Parte 08: no Anexo C, os desenhos de REST APIs, POO e Lógica saíram com HTML misturado. Conferir com o protótipo.
@@ -94,3 +91,4 @@ Componente `HomePage`: sem props.
 | Data | Mudança |
 |---|---|
 | 2026-12-16 | Criação |
+| 2026-12-16 | Parte 03: porta da API nos `.env.example` mudou para 3333; `setup.test.ts` do back removido, substituído pelos testes de rota |
