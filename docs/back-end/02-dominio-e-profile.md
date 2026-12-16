@@ -108,11 +108,11 @@ Campos que aceitam `null`:
 
 ## 8. Como dar manutenção
 - Para adicionar um campo, altere o DTO, depois `Profile.ts` (atributo, validação, construtor e `toDTO()`) e `CreateProfileContent.ts`. O typecheck aponta o que faltar, **menos a validação**.
-- A partir da parte 04, repita a mudança do DTO em `front-end/src/types/`.
+- Repita a mudança do DTO em `front-end/src/types/`.
 - O repositório em memória perde os dados quando o servidor reinicia. O seed da parte 03 os recoloca.
 
 ## 9. Pendências e próximos passos
-- Parte 04: o front formata as datas (`2026-06` → `06/2026`) e mostra "atual" quando `endMonth` é `null`.
+- Nenhuma. O front formata as datas em `front-end/src/utils/` desde a parte 04.
 
 ## 10. Histórico
 | Data | Mudança |

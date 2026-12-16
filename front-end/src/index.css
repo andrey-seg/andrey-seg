@@ -1,1 +1,41 @@
 @import "tailwindcss";
+
+/* Apfel Grotezk © Collletttivo — SIL Open Font License 1.1 (public/fonts/ApfelGrotezk-LICENSE.txt) */
+@font-face {
+    font-family: "Apfel Grotezk";
+    font-weight: 400;
+    font-display: swap;
+    src: url("/fonts/ApfelGrotezk-Regular.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "Apfel Grotezk";
+    font-weight: 700;
+    font-display: swap;
+    src: url("/fonts/ApfelGrotezk-Fett.woff2") format("woff2");
+}
+
+@theme {
+    --color-bg: #0e0e0e;
+    --color-surface: #161616;
+    --color-line: #2a2a2a;
+    --color-accent: #c8f55a;
+    --color-accent2: #5af5c8;
+    --color-ink: #e8e8e0;
+    --color-muted: #888888;
+    --color-card-text: #b0b0a8;
+
+    --font-display: "Apfel Grotezk", "DM Sans", sans-serif;
+    --font-mono: "Space Mono", monospace;
+    --font-sans: "DM Sans", sans-serif;
+}
+
+@layer base {
+    body {
+        @apply bg-bg font-sans text-ink antialiased;
+    }
+
+    :focus-visible {
+        @apply outline-2 outline-offset-3 outline-accent2;
+    }
+}

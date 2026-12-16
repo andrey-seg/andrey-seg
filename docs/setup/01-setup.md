@@ -51,7 +51,7 @@ Variáveis de ambiente (os nomes estão no `.env.example` de cada projeto):
 | back-end | `REPOSITORY_DRIVER` | só aceita `memory` neste projeto |
 | front-end | `VITE_API_URL` | endereço da API |
 
-As do back são lidas desde a parte 03 (valores padrão em [03-api](../api/03-api.md)). A do front será lida na parte 04.
+As do back são lidas desde a parte 03 (valores padrão em [03-api](../api/03-api.md)). A do front é lida desde a parte 04.
 
 Componente `HomePage`: sem props.
 
@@ -81,7 +81,6 @@ Componente `HomePage`: sem props.
 - Não rode `npm audit fix --force` no back: ele troca a versão do Jest. Os avisos não afetam produção.
 
 ## 9. Pendências e próximos passos
-- Parte 04: cores, fontes, favicon, `types/` e `services/`.
 - Parte 05: faltam o PDF do currículo e os textos expandidos das soft skills, que o dono precisa fornecer.
 - Parte 08: no Anexo C, os desenhos de REST APIs, POO e Lógica saíram com HTML misturado. Conferir com o protótipo.
 - Parte 08: conferir a licença da ReactDrops antes de publicar, porque o repositório do GitHub já é público.
@@ -92,3 +91,4 @@ Componente `HomePage`: sem props.
 |---|---|
 | 2026-12-16 | Criação |
 | 2026-12-16 | Parte 03: porta da API nos `.env.example` mudou para 3333; `setup.test.ts` do back removido, substituído pelos testes de rota |
+| 2026-12-16 | Parte 04: pendência das cores, fontes e tipos removida, já concluída |

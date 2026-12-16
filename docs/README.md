@@ -8,7 +8,7 @@ O padrão de código está em [CODING-STANDARDS.md](../CODING-STANDARDS.md).
 | 01 | Setup | ✅ concluída | [01-setup](setup/01-setup.md) |
 | 02 | Domínio e Profile | ✅ concluída | [02-dominio-e-profile](back-end/02-dominio-e-profile.md) |
 | 03 | API | ✅ concluída | [03-api](api/03-api.md) |
-| 04 | Front: base | ⬜ a fazer | |
+| 04 | Front: base | ✅ concluída | [04-front-base](front-end/04-front-base.md) |
 | 05 | Front: seções | ⬜ a fazer | |
 | 06 | Efeitos CSS | ⬜ a fazer | |
 | 07 | Loader | ⬜ a fazer | |
@@ -18,6 +18,8 @@ O padrão de código está em [CODING-STANDARDS.md](../CODING-STANDARDS.md).
 ## Como rodar
 
 Os dois projetos são independentes: rode os comandos de dentro de `back-end/` ou de `front-end/`.
+
+Para ver o site, deixe os dois `npm run dev` abertos, cada um em um terminal. Na primeira vez, copie `front-end/.env.example` para `front-end/.env`.
 
 | Comando | Back-end | Front-end |
 |---|---|---|

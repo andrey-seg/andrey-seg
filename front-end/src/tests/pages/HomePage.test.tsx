@@ -1,11 +1,44 @@
 import { render, screen } from "@testing-library/react";
-import { describe, expect, it } from "vitest";
+import userEvent from "@testing-library/user-event";
+import { beforeEach, describe, expect, it, vi } from "vitest";
 import { HomePage } from "../../pages/HomePage";
+import { getProfile } from "../../services/profileService";
+import { CreateProfile } from "../CreateProfile";
+
+vi.mock("../../services/profileService");
 
 describe("HomePage", () => {
-    it("shows the owner's name as the main heading", () => {
+    beforeEach(() => {
+        vi.mocked(getProfile).mockReset();
+    });
+
+    it("shows a loading message and then the profile", async () => {
+        vi.mocked(getProfile).mockResolvedValue({ success: true, data: CreateProfile() });
+
         render(<HomePage />);
 
-        expect(screen.getByRole("heading", { level: 1, name: "Andrey Segobia" })).toBeInTheDocument();
+        expect(screen.getByRole("status")).toHaveTextContent("Carregando currículo…");
+        expect(await screen.findByRole("heading", { level: 1, name: "Ada Lovelace" })).toBeInTheDocument();
+        expect(screen.queryByRole("status")).not.toBeInTheDocument();
+    });
+
+    it("shows the error and loads the profile after 'Tentar de novo'", async () => {
+        const user = userEvent.setup();
+        vi.mocked(getProfile).mockResolvedValueOnce({ success: false, error: "Could not reach the server" });
+        vi.mocked(getProfile).mockResolvedValueOnce({ success: true, data: CreateProfile() });
+        render(<HomePage />);
+        expect(await screen.findByRole("alert")).toHaveTextContent("Não foi possível carregar o currículo.");
+
+        await user.click(screen.getByRole("button", { name: "Tentar de novo" }));
+
+        expect(await screen.findByRole("heading", { level: 1, name: "Ada Lovelace" })).toBeInTheDocument();
+    });
+
+    it("shows a message when there is no content", async () => {
+        vi.mocked(getProfile).mockResolvedValue({ success: true });
+
+        render(<HomePage />);
+
+        expect(await screen.findByText("O currículo ainda não tem conteúdo.")).toBeInTheDocument();
     });
 });

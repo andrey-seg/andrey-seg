@@ -92,7 +92,6 @@ sequenceDiagram
 - `CORS_ORIGIN` é só o domínio, sem caminho e sem barra no fim: `https://andrey-seg.github.io`, e não `https://andrey-seg.github.io/andrey-seg/`.
 
 ## 9. Pendências e próximos passos
-- Parte 04: o front busca `GET /profile` e copia os DTOs para `types/`.
 - Parte 05: faltam os textos expandidos das soft skills, que o dono precisa fornecer.
 - Parte 09: definir `CORS_ORIGIN` no Render. O `PORT` é definido pelo próprio Render.
 
@@ -100,3 +99,4 @@ sequenceDiagram
 | Data | Mudança |
 |---|---|
 | 2026-12-16 | Criação |
+| 2026-12-16 | Parte 04: pendência do front removida, já concluída |
