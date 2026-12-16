@@ -1,6 +1,7 @@
 import { useCallback, useState } from "react";
 import { GlassLoader } from "../components/GlassLoader";
 import { ProfileContent } from "../components/ProfileContent";
+import { UserPointer } from "../components/UserPointer";
 import { useProfile } from "../hooks/useProfile";
 
 export function HomePage() {
@@ -13,6 +14,7 @@ export function HomePage() {
         <>
             {loaderDone && <ProfileContent profile={profile} loading={loading} error={error} onRetry={reload} />}
             <GlassLoader ready={!loading} onDone={finishLoader} />
+            <UserPointer />
         </>
     );
 }

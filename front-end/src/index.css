@@ -126,3 +126,9 @@
         @apply outline-2 outline-offset-3 outline-accent2;
     }
 }
+
+/* Set by useFollowPointer, which draws the pointer itself. */
+.hide-native-cursor,
+.hide-native-cursor * {
+    cursor: none !important;
+}

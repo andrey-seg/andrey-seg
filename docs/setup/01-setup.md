@@ -81,7 +81,6 @@ Componente `HomePage`: sem props.
 - Não rode `npm audit fix --force` no back: ele troca a versão do Jest. Os avisos não afetam produção.
 
 ## 9. Pendências e próximos passos
-- Parte 08: conferir a licença da ReactDrops antes de publicar, porque o repositório do GitHub já é público.
 - O protótipo está em `prototipos-curriculo-andrey/alta-fidelidade/`, e não em `docs/referencia/`. Ele será usado de onde está.
 
 ## 10. Histórico
@@ -91,3 +90,4 @@ Componente `HomePage`: sem props.
 | 2026-12-16 | Parte 03: porta da API nos `.env.example` mudou para 3333; `setup.test.ts` do back removido, substituído pelos testes de rota |
 | 2026-12-16 | Parte 04: pendência das cores, fontes e tipos removida, já concluída |
 | 2026-12-16 | Parte 05: pendências do PDF, das soft skills e do Anexo C movidas para o relatório 05 |
+| 2026-12-16 | Parte 08: licença da ReactDrops conferida; pendência removida |

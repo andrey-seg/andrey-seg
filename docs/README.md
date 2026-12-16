@@ -12,7 +12,7 @@ O padrão de código está em [CODING-STANDARDS.md](../CODING-STANDARDS.md).
 | 05 | Front: seções | ✅ concluída | [05-front-secoes](front-end/05-front-secoes.md) |
 | 06 | Efeitos CSS | ✅ concluída | [06-efeitos-css](front-end/06-efeitos-css.md) |
 | 07 | Loader | ✅ concluída | [07-loader](front-end/07-loader.md) |
-| 08 | Bibliotecas de efeito | 🚧 em andamento | [08-bibliotecas-de-efeito](front-end/08-bibliotecas-de-efeito.md) |
+| 08 | Bibliotecas de efeito | ✅ concluída | [08-bibliotecas-de-efeito](front-end/08-bibliotecas-de-efeito.md) |
 | 09 | Deploy | ⬜ a fazer | |
 
 ## Como rodar

@@ -67,7 +67,7 @@ sequenceDiagram
 |---|---|---|
 | Logos extraídos do protótipo do dono | já estavam embutidos nele, então nada foi baixado | baixar do Devicon |
 | Faixa feita nesta parte | é só CSS, e a janela depende dela | deixar para a parte 08 |
-| Selo em CSS por enquanto | a parte 08 troca o interior do `TechBadge` pela ReactDrops | esperar a parte 08 |
+| Selo em CSS | decisão do dono na parte 08, por causa da licença da ReactDrops | Enamel Badge |
 | Janela com `<dialog>` | Esc, foco preso e retorno do foco já vêm do navegador | janela feita com `div` |
 | A palavra DEV surge ao abrir | está no protótipo, embora não na tabela A5.5 | deixar parada |
 | Elementos na rolagem usam `li`, e o hover usa o cartão | as duas animações mexem na posição e brigariam no mesmo elemento | tudo no mesmo elemento |
@@ -100,7 +100,7 @@ sequenceDiagram
 - `overflow-hidden` em volta de um elemento com `reveal-on-scroll` quebra o efeito.
 
 ## 9. Pendências e próximos passos
-- Parte 08: trocar o selo em CSS pelo Enamel Badge, e conferir a licença da ReactDrops antes de publicar.
+- Nenhuma no código.
 
 ## 10. Histórico
 | Data | Mudança |
@@ -108,3 +108,4 @@ sequenceDiagram
 | 2026-12-16 | Criação |
 | 2026-12-16 | Parte 07: corrigido o `npm run test`, que terminava com erro porque o ambiente de testes não tem `scrollIntoView`. O site não era afetado |
 | 2026-12-16 | Parte 08: `useIsVisible` ganhou a margem opcional |
+| 2026-12-16 | Parte 08: o dono decidiu manter os selos em CSS |
