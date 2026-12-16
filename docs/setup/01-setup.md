@@ -23,7 +23,7 @@ Criar a base do monorepo: dois projetos independentes (`back-end/` e `front-end/
 | `front-end/index.html` | página HTML onde o React é montado |
 | `front-end/src/main.tsx` | ponto de entrada: monta a `HomePage` |
 | `front-end/src/index.css` | importa o Tailwind |
-| `front-end/src/pages/HomePage.tsx` | página provisória, só com o nome |
+| `front-end/src/pages/HomePage.tsx` | a página do site (partes 04 e 05) |
 | `front-end/src/tests/setup.ts` | matchers do `jest-dom` e limpeza da tela entre testes |
 | `front-end/src/tests/pages/HomePage.test.tsx` | prova que Vitest, React e Testing Library funcionam juntos |
 
@@ -81,8 +81,6 @@ Componente `HomePage`: sem props.
 - Não rode `npm audit fix --force` no back: ele troca a versão do Jest. Os avisos não afetam produção.
 
 ## 9. Pendências e próximos passos
-- Parte 05: faltam o PDF do currículo e os textos expandidos das soft skills, que o dono precisa fornecer.
-- Parte 08: no Anexo C, os desenhos de REST APIs, POO e Lógica saíram com HTML misturado. Conferir com o protótipo.
 - Parte 08: conferir a licença da ReactDrops antes de publicar, porque o repositório do GitHub já é público.
 - O protótipo está em `prototipos-curriculo-andrey/alta-fidelidade/`, e não em `docs/referencia/`. Ele será usado de onde está.
 
@@ -92,3 +90,4 @@ Componente `HomePage`: sem props.
 | 2026-12-16 | Criação |
 | 2026-12-16 | Parte 03: porta da API nos `.env.example` mudou para 3333; `setup.test.ts` do back removido, substituído pelos testes de rota |
 | 2026-12-16 | Parte 04: pendência das cores, fontes e tipos removida, já concluída |
+| 2026-12-16 | Parte 05: pendências do PDF, das soft skills e do Anexo C movidas para o relatório 05 |

@@ -3,7 +3,7 @@
 **Status:** ✅ concluída · **Data:** 2026-12-16 · **Área:** front-end
 
 ## 1. Objetivo
-Preparar o front-end para as seções do site: cores, fontes, favicon, tipos dos dados e a busca do currículo na API. A `HomePage` ainda é provisória e mostra só nome, título e cidade.
+Preparar o front-end para as seções do site: cores, fontes, favicon, tipos dos dados e a busca do currículo na API. As seções da `HomePage` estão na [parte 05](05-front-secoes.md).
 
 ## 2. Arquivos
 Caminhos a partir de `front-end/`.
@@ -96,8 +96,6 @@ Fontes: `font-display` (Apfel Grotezk), `font-mono` (Space Mono) e `font-sans` (
 - Use `http://localhost:5173`, e não `127.0.0.1`: a API só libera o primeiro endereço.
 
 ## 9. Pendências e próximos passos
-- Parte 05: as sete seções substituem o conteúdo provisório da `HomePage`.
-- Parte 05: faltam o PDF do currículo e os textos expandidos das soft skills, que o dono precisa fornecer.
 - Parte 07: o loader substitui o texto "Carregando currículo…".
 - Parte 09: configurar a base `/andrey-seg/` e o `VITE_API_URL` de produção.
 
@@ -105,3 +103,4 @@ Fontes: `font-display` (Apfel Grotezk), `font-mono` (Space Mono) e `font-sans` (
 | Data | Mudança |
 |---|---|
 | 2026-12-16 | Criação |
+| 2026-12-16 | Parte 05: pendências das seções removidas, agora no relatório 05 |

@@ -28,11 +28,14 @@
     --font-display: "Apfel Grotezk", "DM Sans", sans-serif;
     --font-mono: "Space Mono", monospace;
     --font-sans: "DM Sans", sans-serif;
+
+    --text-xs--line-height: 1.65;
+    --text-sm--line-height: 1.65;
 }
 
 @layer base {
     body {
-        @apply bg-bg font-sans text-ink antialiased;
+        @apply bg-bg font-sans leading-[1.65] font-light text-ink antialiased;
     }
 
     :focus-visible {

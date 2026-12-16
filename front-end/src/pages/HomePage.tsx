@@ -1,4 +1,16 @@
+import { AboutSection } from "../components/AboutSection";
+import { ContactFooter } from "../components/ContactFooter";
+import { ExperienceSection } from "../components/ExperienceSection";
+import { HeroSection } from "../components/HeroSection";
+import { ProfileSidebar } from "../components/ProfileSidebar";
+import { ProjectsSection } from "../components/ProjectsSection";
+import { SoftSkillsSection } from "../components/SoftSkillsSection";
+import { TechnologiesSection } from "../components/TechnologiesSection";
 import { useProfile } from "../hooks/useProfile";
+
+// The owner has not provided the PDF yet. When public/curriculo-andrey-segobia.pdf exists, use:
+// `${import.meta.env.BASE_URL}curriculo-andrey-segobia.pdf`
+const RESUME_URL: string | null = null;
 
 export function HomePage() {
     const { profile, loading, error, reload } = useProfile();
@@ -35,12 +47,31 @@ export function HomePage() {
     }
 
     return (
-        <main className="flex flex-col gap-4 p-6">
-            <h1 className="font-display text-5xl font-bold">
-                {profile.firstName} <span className="text-accent">{profile.lastName}</span>
-            </h1>
-            <p className="font-mono text-sm text-accent2">{profile.headline}</p>
-            <p className="text-muted">{profile.location}</p>
-        </main>
+        <>
+            <HeroSection
+                firstName={profile.firstName}
+                lastName={profile.lastName}
+                headline={profile.headline}
+                location={profile.location}
+            />
+            <main>
+                <AboutSection about={profile.about} />
+                <div className="lg:flex">
+                    <div className="min-w-0 flex-1">
+                        <ExperienceSection experiences={profile.experiences} />
+                    </div>
+                    <ProfileSidebar
+                        education={profile.education}
+                        certifications={profile.certifications}
+                        awards={profile.awards}
+                        languages={profile.languages}
+                    />
+                </div>
+                <ProjectsSection projects={profile.projects} />
+                <TechnologiesSection technologies={profile.technologies} skillGroups={profile.skillGroups} />
+                <SoftSkillsSection softSkills={profile.softSkills} nextGoals={profile.nextGoals} />
+            </main>
+            <ContactFooter contact={profile.contact} resumeUrl={RESUME_URL} />
+        </>
     );
 }

@@ -9,7 +9,7 @@ O padrão de código está em [CODING-STANDARDS.md](../CODING-STANDARDS.md).
 | 02 | Domínio e Profile | ✅ concluída | [02-dominio-e-profile](back-end/02-dominio-e-profile.md) |
 | 03 | API | ✅ concluída | [03-api](api/03-api.md) |
 | 04 | Front: base | ✅ concluída | [04-front-base](front-end/04-front-base.md) |
-| 05 | Front: seções | ⬜ a fazer | |
+| 05 | Front: seções | ✅ concluída | [05-front-secoes](front-end/05-front-secoes.md) |
 | 06 | Efeitos CSS | ⬜ a fazer | |
 | 07 | Loader | ⬜ a fazer | |
 | 08 | Bibliotecas de efeito | ⬜ a fazer | |

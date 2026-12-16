@@ -22,6 +22,16 @@ describe("HomePage", () => {
         expect(screen.queryByRole("status")).not.toBeInTheDocument();
     });
 
+    it("offers links to the projects and contact sections", async () => {
+        vi.mocked(getProfile).mockResolvedValue({ success: true, data: CreateProfile() });
+
+        render(<HomePage />);
+
+        expect(await screen.findByRole("link", { name: "Ver projetos" })).toHaveAttribute("href", "#projetos");
+        expect(screen.getByRole("link", { name: "Entrar em contato" })).toHaveAttribute("href", "#contato");
+        expect(screen.getByRole("contentinfo")).toHaveAttribute("id", "contato");
+    });
+
     it("shows the error and loads the profile after 'Tentar de novo'", async () => {
         const user = userEvent.setup();
         vi.mocked(getProfile).mockResolvedValueOnce({ success: false, error: "Could not reach the server" });
