@@ -1,0 +1,55 @@
+name: Deploy site
+
+# Started by hand (Actions > Deploy site > Run workflow), so a push never replaces the live site.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: front-end
+    env:
+      VITE_API_URL: ${{ vars.VITE_API_URL }}
+    steps:
+      - name: Check the API address
+        working-directory: .
+        run: |
+          case "$VITE_API_URL" in
+            https://*/) echo "::error::Remove the final slash from VITE_API_URL"; exit 1 ;;
+            https://*) ;;
+            *) echo "::error::Create the repository variable VITE_API_URL with the https address of the API"; exit 1 ;;
+          esac
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 26
+          cache: npm
+          cache-dependency-path: front-end/package-lock.json
+      - run: npm ci
+      - run: npm run test
+      - run: npm run build
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: front-end/dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

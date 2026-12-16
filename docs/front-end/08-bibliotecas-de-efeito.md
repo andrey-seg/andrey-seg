@@ -17,6 +17,7 @@ Caminhos a partir de `front-end/src/`.
 | Arquivo | Responsabilidade |
 |---|---|
 | `vendor/react-bits/` | código da React Bits, sem alterações, e a licença dele |
+| `../public/licenses/react-bits.txt` | cópia da licença que vai junto com o site publicado |
 | `components/FooterBackground.tsx` | configura o efeito e decide quando ele existe |
 | `components/ContactFooter.tsx` | recebeu o fundo e as caixas sólidas atrás do texto |
 | `components/UserPointer.tsx` | desenho da seta e da etiqueta "você" |
@@ -93,7 +94,7 @@ Esta é uma leitura dos textos, não um parecer jurídico.
 
 ## 8. Como dar manutenção
 - Aparência do fundo: props em `FooterBackground.tsx`.
-- Não edite `vendor/`. Para atualizar, copie de novo o arquivo de `https://reactbits.dev/r/FaultyTerminal-TS-CSS.json` e confira as props.
+- Não edite `vendor/`. Para atualizar, copie de novo o arquivo de `https://reactbits.dev/r/FaultyTerminal-TS-CSS.json` e confira as props. Atualize também as duas cópias da licença.
 - Desenho e cor do ponteiro: `UserPointer.tsx`. A regra que esconde o cursor nativo está no fim do `index.css`.
 - Para desligar o ponteiro, remova `<UserPointer />` da `HomePage`.
 - Texto novo no rodapé precisa da caixa `bg-surface`.
@@ -107,3 +108,4 @@ Esta é uma leitura dos textos, não um parecer jurídico.
 |---|---|
 | 2026-12-16 | Criação, com o fundo do rodapé |
 | 2026-12-16 | Ponteiro próprio; selos mantidos em CSS, por decisão do dono |
+| 2026-12-16 | Parte 09: licença da React Bits incluída no site publicado |

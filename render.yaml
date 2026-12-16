@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: andrey-seg-api
+    runtime: node
+    plan: free
+    rootDir: back-end
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: "26"
+      - key: CORS_ORIGIN
+        value: https://andrey-seg.github.io
+      - key: REPOSITORY_DRIVER
+        value: memory
