@@ -1,0 +1,28 @@
+# Documentação do projeto
+
+Site de currículo de Andrey Segobia: back-end somente leitura (Express) e front-end em React.
+O padrão de código está em [CODING-STANDARDS.md](../CODING-STANDARDS.md).
+
+| Nº | Parte | Status | Relatório |
+|---|---|---|---|
+| 01 | Setup | ✅ concluída | [01-setup](setup/01-setup.md) |
+| 02 | Domínio e Profile | ⬜ a fazer | |
+| 03 | API | ⬜ a fazer | |
+| 04 | Front: base | ⬜ a fazer | |
+| 05 | Front: seções | ⬜ a fazer | |
+| 06 | Efeitos CSS | ⬜ a fazer | |
+| 07 | Loader | ⬜ a fazer | |
+| 08 | Bibliotecas de efeito | ⬜ a fazer | |
+| 09 | Deploy | ⬜ a fazer | |
+
+## Como rodar
+
+Os dois projetos são independentes: rode os comandos de dentro de `back-end/` ou de `front-end/`.
+
+| Comando | Back-end | Front-end |
+|---|---|---|
+| `npm install` | instala as dependências | instala as dependências |
+| `npm run dev` | só a partir da parte 03 (falta o `server.ts`) | abre em `http://localhost:5173` |
+| `npm run typecheck` | confere os tipos | confere os tipos |
+| `npm run test` | Jest | Vitest |
+| `npm run build` | gera `dist/` | gera `dist/` |
