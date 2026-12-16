@@ -6,7 +6,7 @@ O padrão de código está em [CODING-STANDARDS.md](../CODING-STANDARDS.md).
 | Nº | Parte | Status | Relatório |
 |---|---|---|---|
 | 01 | Setup | ✅ concluída | [01-setup](setup/01-setup.md) |
-| 02 | Domínio e Profile | ⬜ a fazer | |
+| 02 | Domínio e Profile | ✅ concluída | [02-dominio-e-profile](back-end/02-dominio-e-profile.md) |
 | 03 | API | ⬜ a fazer | |
 | 04 | Front: base | ⬜ a fazer | |
 | 05 | Front: seções | ⬜ a fazer | |
